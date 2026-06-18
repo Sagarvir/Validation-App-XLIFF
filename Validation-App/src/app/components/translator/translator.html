@@ -1,36 +1,20 @@
 
-<div>
+<!-- <div>
   <select [(ngModel)]="selectedLang" (ngModelChange)="changeLanguage($event)">
     <option *ngFor="let lang of languages" [value]="lang.code">
       {{ lang.label }}
     </option>
   </select>
-</div>
+</div> -->
 
-<hr>
+<!-- <hr> -->
 
-<div *ngFor="let key of keys">
-  <span [ngClass]="{'missing': isMissing(key)}">
-    {{ getTranslation(key) }}
-  </span>
-</div>
-
-<hr>
-
+<!-- Static translated content (XLIFF way) -->
 <p>
-  
-<span [ngClass]="{'missing': isMissing('WELCOME_TO')}">
-    {{ getTranslation('WELCOME_TO') }}
-  </span>
- Translation Management App.
-  
-<span [ngClass]="{'missing': isMissing('THIS_APP_HELPS')}">
-    {{ getTranslation('THIS_APP_HELPS') }}
-  </span>
- Translation Management App
-  
-<span [ngClass]="{'missing': isMissing('UNCHANGED')}">
-    {{ getTranslation('UNCHANGED') }}
-  </span>
+  <span i18n="@@WELCOME_TO">Welcome to</span>
+  Translation Management App.
 
+  <span i18n="@@THIS_APP_HELPS">This app helps you manage translations.</span>
+
+  <span i18n="@@UNCHANGED">This part stays same.</span>
 </p>

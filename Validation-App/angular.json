@@ -7,6 +7,15 @@
   "newProjectRoot": "projects",
   "projects": {
     "translation-app": {
+      "i18n": {
+  "sourceLocale": "en",
+  "locales": {
+    "fr": "src/assets/i18n/messages.fr.xlf",
+    "es": "src/assets/i18n/messages.es.xlf",
+    "de": "src/assets/i18n/messages.de.xlf",
+    "ja": "src/assets/i18n/messages.ja.xlf"
+  }
+},
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -21,13 +30,11 @@
             "assets": [
               {
                 "glob": "**/*",
-                "input":"src/assets",
+                "input": "src/assets",
                 "output": "assets"
               }
             ],
-            "styles": [
-              "src/styles.css"
-            ],
+            "styles": ["src/styles.css"],
             "server": "src/main.server.ts",
             "outputMode": "server",
             "security": {
@@ -35,9 +42,22 @@
             },
             "ssr": {
               "entry": "src/server.ts"
-            }
+            },
+            "polyfills": ["@angular/localize/init"]
           },
           "configurations": {
+            "fr": {
+  "localize": ["fr"]
+},
+"es": {
+  "localize": ["es"]
+},
+"de": {
+  "localize": ["de"]
+},
+"ja": {
+  "localize": ["ja"]
+},
             "production": {
               "budgets": [
                 {
@@ -64,6 +84,18 @@
         "serve": {
           "builder": "@angular/build:dev-server",
           "configurations": {
+            "fr": {
+  "buildTarget": "translation-app:build:fr"
+},
+"es": {
+  "buildTarget": "translation-app:build:es"
+},
+"de": {
+  "buildTarget": "translation-app:build:de"
+},
+"ja": {
+  "buildTarget": "translation-app:build:ja"
+},
             "production": {
               "buildTarget": "translation-app:build:production"
             },

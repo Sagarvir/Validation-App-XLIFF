@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en-US" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="WELCOME_TO">
+  <source>Welcome to</source>
+  <target>Bienvenue à</target>
+</trans-unit>
+
+<trans-unit id="THIS_APP_HELPS">
+  <source>This app helps you manage translations.</source>
+  <target>Cette application vous aide à gérer les traductions.</target>
+</trans-unit>
+
+  <trans-unit id="UNCHANGED">
+    <source>This part stays same.</source>
+    <target>Cette partie reste la même.</target>
+  </trans-unit>
+    </body>
+  </file>
+</xliff>

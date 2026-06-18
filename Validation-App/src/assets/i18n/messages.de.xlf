@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en-US" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="mainParagraph" datatype="html">
+        <source> Welcome to <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>Translation Management App<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/>. This application helps you translate text easily while keeping product names like <x id="START_BOLD_TEXT" ctype="x-b" equiv-text="&lt;b&gt;"/>Translation Management App<x id="CLOSE_BOLD_TEXT" ctype="x-b" equiv-text="&lt;/b&gt;"/> unchanged.
+</source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/translator/translator.html</context>
+          <context context-type="linenumber">14,17</context>
+        </context-group>
+      </trans-unit>
+      
+      <trans-unit id="WELCOME_TO">
+  <source>Welcome to</source>
+  <target>Willkommen bei</target>
+</trans-unit>
+
+<trans-unit id="THIS_APP_HELPS">
+  <source>This app helps you manage translations.</source>
+  <target>Diese App hilft Ihnen, Übersetzungen zu verwalten.</target>
+</trans-unit>
+
+<trans-unit id="UNCHANGED">
+  <source>This part stays same.</source>
+  <target>Dieser Teil bleibt gleich.</target>
+</trans-unit>
+    </body>
+  </file>
+</xliff>
